@@ -12,7 +12,7 @@ Con el fin de practicar el formato SVG y los diseños en [Inkscape](https://gith
 
 ## Freecad
 
-El diseño 3D de piezas y otros objetos esta recogido en [Freecad](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/FreeCad) y los ficheros fuente están guardados en [freecada](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/freecada)
+El diseño 3D de piezas y otros objetos esta recogido en [Freecad](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/FreeCad) y los ficheros fuente están guardados en [freecada](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/freecada) y lo hecho en las sesiones donde se aprende croquis se recoge en el directorio [croquis](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/croquis)
 
 ## FPGA
 
@@ -22,4 +22,4 @@ Los programas hechos para la FPGA Alhambra II mediante Icestudio están en __ y 
 
 Un saludo de la misericordiosa Universidad Rey Juan Carlos
 
-![](https://github.com/gbernalr/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
+![](https://github.com/gbernalr/Mecatronica-2022-2023/blob/main/resources/Logo-urjc.png)
