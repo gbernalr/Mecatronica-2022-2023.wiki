@@ -1,9 +1,25 @@
-Welcome to the Mecatronica-2022-2023 wiki!
+Wiki de la asignatura de Mecatrónica 2022-23
 
-# Mola, esto mola.
+# Índice.
 
-Es que esto esta de **locos** eh.
+## Markdown
 
-Esta imagen si que mola
+Todo el trabajo hecho para dominar Markdown está en *** y en la carpeta [markdown](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/markdown)
+
+## Inkscape
+
+Con el fin de practicar el formato SVG y los diseños en [Inkscape](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/Inkscape) y los ficheros fuente de donde se sacan está en [inkscape](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/svg)
+
+## Freecad
+
+El diseño 3D de piezas y otros objetos esta recogido en [Freecad](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/FreeCad) y los ficheros fuente están guardados en [freecada](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/freecada)
+
+## FPGA
+
+Los programas hechos para la FPGA Alhambra II mediante Icestudio están en __ y en la carpeta __ el código fuente.
+
+------------------------
+
+Un saludo de la misericordiosa Universidad Rey Juan Carlos
 
 ![](https://github.com/gbernalr/Mecatronica-2022-2023/raw/main/Logo-urjc.png)
