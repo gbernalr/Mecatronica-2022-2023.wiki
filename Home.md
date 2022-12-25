@@ -20,6 +20,6 @@ Los programas hechos para la FPGA Alhambra II mediante Icestudio están en __ y 
 
 ------------------------
 
-Un saludo de la misericordiosa Universidad Rey Juan Carlos
+Un saludo a la misericordiosa Universidad Rey Juan Carlos
 
 ![](https://github.com/gbernalr/Mecatronica-2022-2023/blob/main/resources/Logo-urjc.png)
