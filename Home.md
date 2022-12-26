@@ -4,7 +4,7 @@ Wiki de la asignatura de Mecatrónica 2022-23
 
 ## Markdown
 
-Todo el trabajo hecho para dominar Markdown está en *** y en la carpeta [markdown](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/markdown)
+Todo el trabajo hecho para dominar Markdown está en la página del mismo [nombre](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/Markdown) y en la carpeta [markdown](https://github.com/gbernalr/Mecatronica-2022-2023/tree/main/markdown)
 
 ## Inkscape
 
@@ -16,7 +16,7 @@ El diseño 3D de piezas y otros objetos esta recogido en [Freecad](https://githu
 
 ## FPGA
 
-Los programas hechos para la FPGA Alhambra II mediante Icestudio están en __ y en la carpeta __ el código fuente.
+Los programas hechos para la FPGA Alhambra II mediante Icestudio están en la página de [FPGA](https://github.com/gbernalr/Mecatronica-2022-2023/wiki/FPGA) y en la carpeta __ el código fuente.
 
 ------------------------
 
